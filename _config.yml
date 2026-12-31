@@ -96,7 +96,7 @@ content:
             - 클로드코드 활용한 인사시스템 레거시를 Admin Builder로 변환하는 변환기 구축하여 전환 생산성을 80% 높임
              
       - layout: left
-        title: HR AI 시스템 구축
+        title: HR AI 플랫폼 구축
         sub_title: 넷마블
         caption: 2025.01 ~ 현재
         description: | # this will include new lines to allow paragraphs
